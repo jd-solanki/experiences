@@ -21,7 +21,7 @@ const fruits = [
 const filterFruits = (q: string) =>
   fruits.filter((f) => f.toLowerCase().includes(q.trim().toLowerCase()))
 
-// C: debounced async search, icon: magnifier -> spinner -> check -> magnifier
+// Debounced async search, icon: magnifier -> spinner -> check -> magnifier
 const queryC = ref('')
 const doneC = refAutoReset(false, 800)
 const {
@@ -45,7 +45,7 @@ const {
 watchDebounced(queryC, (q) => searchC(0, q), { debounce: 400 })
 const iconC = computed(() => (doneC.value ? 'i-lucide-check' : 'i-lucide-search'))
 
-// D: instant filter, no debounce, no feedback
+// Instant filter, no debounce, no feedback
 const queryD = ref('')
 const resultsD = computed(() => filterFruits(queryD.value))
 </script>

@@ -4,7 +4,7 @@ import { promiseTimeout, refAutoReset, useAsyncState } from '@vueuse/core'
 const toast = useToast()
 const fakeSave = () => promiseTimeout(1500)
 
-// A: loading inside button, then brief check mark
+// Loading inside button, then brief check mark
 const doneA = refAutoReset(false, 1200)
 const successColorA = ref(true)
 async function saveA() {
@@ -12,7 +12,7 @@ async function saveA() {
   doneA.value = true
 }
 
-// B: disable button, then toast
+// Disable button, then toast
 const { isLoading: busyB, executeImmediate: saveB } = useAsyncState(fakeSave, undefined, {
   immediate: false,
   onSuccess: () =>
