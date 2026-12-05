@@ -1,0 +1,27 @@
+# pnpm reads settings only from this file; the same key in `.npmrc` is silently inert.
+minimumReleaseAge: 1440
+
+shamefullyHoist: true
+
+shellEmulator: true
+
+# Vite+ manages Node and pnpm, so pnpm neither switches nor downloads either on a version mismatch.
+pmOnFail: ignore
+runtimeOnFail: ignore
+
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 262800
+# tsrs's `0.0.0-bootstrap.0` publish makes the policy reject every later tsrs release, the one
+# vite-plus pins included (https://github.com/oxc-project/tsrs/issues/945). Exact version only.
+trustPolicyExclude:
+  - 'tsrs@7.1.0-beta.tsrs4'
+
+overrides:
+  vite: 'npm:@voidzero-dev/vite-plus-core@8.3.8001'
+
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+  vue-demi: true
