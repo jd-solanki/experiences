@@ -1,5 +1,7 @@
 export default defineAppConfig({
   ui: {
+    // The only code tree is in the page code modal: fill it edge to edge instead of a fixed 450px.
+    prose: { codeTree: { slots: { root: 'lg:h-full my-0 border-0 rounded-none' } } },
     colors: {
       neutral: 'neutral',
     },
