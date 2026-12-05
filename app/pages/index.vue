@@ -2,8 +2,8 @@
 import type { NavigationMenuItem } from '@nuxt/ui'
 
 const links: NavigationMenuItem[] = [
-  { label: 'Hello', icon: 'i-lucide-hand', to: '/hello' },
-  { label: 'World', icon: 'i-lucide-globe', to: '/world' },
+  { label: 'Async button', icon: 'i-lucide-mouse-pointer-click', to: '/async-button' },
+  { label: 'Search input', icon: 'i-lucide-search', to: '/search-input' },
 ]
 </script>
 
@@ -13,6 +13,14 @@ const links: NavigationMenuItem[] = [
       collapsible
       resizable
     >
+      <template #header="{ collapsed }">
+        <span
+          v-if="!collapsed"
+          class="font-semibold"
+          >Experiences</span
+        >
+      </template>
+
       <template #default="{ collapsed }">
         <UNavigationMenu
           :collapsed="collapsed"

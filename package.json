@@ -14,6 +14,7 @@
   },
   "dependencies": {
     "@nuxt/ui": "^4.13.1",
+    "@vueuse/core": "^15.1.0",
     "nuxt": "^4.7.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.46",
@@ -34,7 +35,7 @@
     "runtime": {
       "name": "node",
       "version": "26.13.1",
-      "onFail": "warn"
+      "onFail": "ignore"
     }
   },
   "engines": {
