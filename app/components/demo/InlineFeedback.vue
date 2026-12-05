@@ -2,7 +2,6 @@
 import { promiseTimeout, refAutoReset } from '@vueuse/core'
 
 const done = refAutoReset(false, 1200)
-const successColor = ref(true)
 
 async function save() {
   await promiseTimeout(1500) // fake API call
@@ -11,17 +10,10 @@ async function save() {
 </script>
 
 <template>
-  <div class="flex items-center justify-between gap-4">
-    <UButton
-      loading-auto
-      :icon="done ? 'i-lucide-check' : 'i-lucide-save'"
-      :color="done && successColor ? 'success' : 'primary'"
-      :label="done ? 'Saved' : 'Save'"
-      @click="save"
-    />
-    <USwitch
-      v-model="successColor"
-      label="Success color when done"
-    />
-  </div>
+  <UButton
+    loading-auto
+    :icon="done ? 'i-lucide-check' : 'i-lucide-save'"
+    :label="done ? 'Saved' : 'Save'"
+    @click="save"
+  />
 </template>
