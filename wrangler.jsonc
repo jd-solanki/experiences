@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "experiences",
+  "compatibility_date": "2026-12-01",
+  // Static only: `nuxt generate` writes every page here, so no Worker code runs.
+  "assets": {
+    "directory": ".output/public",
+    "not_found_handling": "404-page",
+  },
+}
