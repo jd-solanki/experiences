@@ -14,6 +14,8 @@ async function save() {
     loading-auto
     :icon="done ? 'i-lucide-check' : 'i-lucide-save'"
     :label="done ? 'Saved' : 'Save'"
-    @click="save"
+    :class="{ 'pointer-events-none': done }"
+    :aria-disabled="done"
+    @click="!done && save()"
   />
 </template>
