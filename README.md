@@ -73,3 +73,7 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+## References
+
+- [Are we stuck with the same Desktop UX forever? — Scott Jenson, Ubuntu Summit 25.10](https://www.youtube.com/watch?v=1fZTOjd_bOQ)
