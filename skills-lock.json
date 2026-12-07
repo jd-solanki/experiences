@@ -35,6 +35,13 @@
       "source": "jd-solanki/ai",
       "sourceType": "github"
     },
+    "context7-cli": {
+      "commit": "fc8cf8b2331e83072a0562f3a4854ba57a027170",
+      "computedHash": "457b507354654aab4fb238bec9672adfad7c0185f510903e3954184113c9d3eb",
+      "skillPath": "skills/context7-cli/SKILL.md",
+      "source": "upstash/context7",
+      "sourceType": "github"
+    },
     "create-pr": {
       "commit": "751af168a37b264f90db5e337213045bfcd3bb91",
       "computedHash": "1270507016cfd103bf2176727b9ef3e006311c3b447a8cf3e4c6b2ca7937bbb7",
@@ -47,6 +54,13 @@
       "computedHash": "90e497b3b9d4394b87f2eacfcb1f82a4d0427715f475919d28c634696ecacef8",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
       "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "find-docs": {
+      "commit": "fc8cf8b2331e83072a0562f3a4854ba57a027170",
+      "computedHash": "80e435f2020187d04db0458a72f1c3cc0d5a16ab2d252bd06719a746136b89c1",
+      "skillPath": "skills/find-docs/SKILL.md",
+      "source": "upstash/context7",
       "sourceType": "github"
     },
     "grilling": {
@@ -88,6 +102,20 @@
       "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "computedHash": "3401d13909707b567ebffae8759651699929ab1a4a771b71a2de9730712c6361",
       "skillPath": "skills/engineering/prototype/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "research": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "computedHash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "retro": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "computedHash": "b8a9784599cae6ee8fcb214ae02ed857a1b36503ea1bc82bbe9fd8c149a87aaf",
+      "skillPath": "skills/engineering/retro/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
@@ -152,6 +180,13 @@
       "computedHash": "c7908e51b69520b848a00ba8529126f81247e4d99eea7df8bed9de9987bd8a4f",
       "skillPath": "skills/in-progress/write-qa-scenarios/SKILL.md",
       "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
+    "writing-for-agents": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "computedHash": "e79a2476b2417b228922453478d9505a6b9af19f3a412e560728ce62ed3555ca",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
       "sourceType": "github"
     },
     "writing-for-humans": {
