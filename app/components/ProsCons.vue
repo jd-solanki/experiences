@@ -20,7 +20,7 @@ const groups = computed(() =>
     <ul
       v-for="(group, i) in groups"
       :key="i"
-      class="text-sm space-y-2"
+      class="text-sm text-pretty space-y-2"
     >
       <li
         v-for="item in group.pros"
