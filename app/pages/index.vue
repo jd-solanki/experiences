@@ -4,6 +4,7 @@ import type { NavigationMenuItem } from '@nuxt/ui'
 const links: NavigationMenuItem[] = [
   { label: 'Async button', icon: 'i-lucide-mouse-pointer-click', to: '/async-button' },
   { label: 'Search input', icon: 'i-lucide-search', to: '/search-input' },
+  { label: 'Truncate file name', icon: 'i-lucide-text-cursor', to: '/truncate-file-name' },
 ]
 </script>
 
