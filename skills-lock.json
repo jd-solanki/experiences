@@ -120,8 +120,8 @@
       "sourceType": "github"
     },
     "run-qa": {
-      "commit": "751af168a37b264f90db5e337213045bfcd3bb91",
-      "computedHash": "2d9f3524e525a430970c3b29c638f4c33f0a3d0c93cf5414dcac57a192cbc911",
+      "commit": "16a8aa340a53006934056f8d6e47fd8f15f8904f",
+      "computedHash": "d6860c15372d5f54332839535c53adccf0bdfa89cb8c0b1c6d49eaa528bc830f",
       "skillPath": "skills/in-progress/run-qa/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
@@ -176,8 +176,8 @@
       "sourceType": "github"
     },
     "write-qa-scenarios": {
-      "commit": "751af168a37b264f90db5e337213045bfcd3bb91",
-      "computedHash": "c7908e51b69520b848a00ba8529126f81247e4d99eea7df8bed9de9987bd8a4f",
+      "commit": "16a8aa340a53006934056f8d6e47fd8f15f8904f",
+      "computedHash": "619f7894cea0dcd1b313ba46b4db62cd7ff0ad3b3dc278ac207aa8b501307f32",
       "skillPath": "skills/in-progress/write-qa-scenarios/SKILL.md",
       "source": "jd-solanki/ai",
       "sourceType": "github"
