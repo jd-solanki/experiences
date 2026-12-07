@@ -10,9 +10,9 @@ const files = [
 </script>
 
 <template>
-  <!-- resize-x: drag the bottom-right corner to change the width -->
+  <!-- resize-x: drag the bottom-right corner to change the width. @container: hide the date when narrow -->
   <ul
-    class="w-56 min-w-32 max-w-full resize-x overflow-hidden rounded-md border border-default divide-y divide-default text-sm"
+    class="@container w-64 min-w-48 max-w-full resize-x overflow-hidden rounded-md border border-default divide-y divide-default text-sm"
   >
     <li
       v-for="file in files"
@@ -26,6 +26,7 @@ const files = [
       <MiddleTruncate
         v-if="middle"
         :text="file.name"
+        :start="5"
         :end="12"
         class="flex-1"
       />
@@ -35,7 +36,7 @@ const files = [
         :title="file.name"
         >{{ file.name }}</span
       >
-      <span class="shrink-0 text-muted">{{ file.date }}</span>
+      <span class="shrink-0 text-muted @max-[15rem]:hidden">{{ file.date }}</span>
     </li>
   </ul>
 </template>
