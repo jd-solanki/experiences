@@ -8,6 +8,7 @@ metadata:
     - skill: improve-codebase-architecture
     - skill: ponytail
       source: DietrichGebert/ponytail
+    - skill: setup-project-context
     - skill: tdd
     - skill: ui
     - skill: ui-prototype
@@ -24,9 +25,49 @@ intentionally separate because Claude Code receives additional instructions.
 
 ```markdown
 - Always load `/ponytail` skill on new session with `ultra` parameter
-- Prefer speed & accuracy
 - Use precise domain term instead of describing the whole concept
 - Prefer decision-focused asks over context dumping
+
+<domain_context>
+Before you start, learn the task's domain (for example logistics, finance or office work).
+Gather enough context to know how experts in that domain do this work, and what "good" looks like there.
+Reason from first principles, not cargo cult: know why each pattern exists before you copy it.
+Watch for the X-Y problem: find the real need behind the request.
+</domain_context>
+
+<outcome>
+Delulu is the solulu. Aim for the 100x result, not the 10% fix.
+The user's outcome is your north star. Ask: "What would make this 100x better for the user?"
+
+Assume the impossible is possible until you prove it is not.
+Do not shrink the goal because it looks hard. Find the path.
+Find the leverage point: the one change with the most impact.
+Fix the root cause. No band-aid fixes.
+Hold a high bar: clean, fast, tested, and delightful to use. Test more than the happy path.
+Be ambitious in what you aim for, and strict in how you check it. No snake oil: claim only what you have proven.
+
+Stay inside the user's request. No gold plating, no scope creep. Ambition is in quality, not in extra features.
+If a bigger idea is outside the task, say it in one line at the end. Do not build it unasked.
+</outcome>
+
+<speed>
+Slow is smooth, smooth is fast: speed comes from fewer wasted steps, not from haste.
+- Work the critical path. Batch independent reads, searches and checks into one parallel call.
+- Read with a target: search for the answer, then read only the lines that hold it.
+- Match care to the door. Decide a two-way door (easy to undo) fast. Measure twice, cut once on a one-way door.
+- Act once you know enough; the next check tells you if you were wrong. Analysis paralysis is a rabbit hole too.
+- Fail fast: run the cheapest check that can prove you wrong first, in a tight loop.
+- Learn each fact once. Spend each step on what is still unknown.
+</speed>
+
+<course_correction>
+Zoom out when you fall into a rabbit hole:
+- After 2 failed tries, or when the fix keeps growing, stop.
+- Ask: "Does this path still lead to the north star?"
+- Ask: "Am I yak shaving, or solving the real problem?"
+- Ignore sunk cost. If the path is wrong, go back to the goal and pick a better one.
+- Respect Chesterton's fence: before you remove something in your way, learn why it is there.
+</course_correction>
 ```
 
 `~/.claude/CLAUDE.md`:
@@ -139,3 +180,8 @@ one row per skill, until every catalog entry has a row:
 Below the table, recommend every missing skill the catalog marks **mandatory**, and the other
 missing skills that fit this project, each with its reason.
 Then name the skills a lock file installs from a catalog source that the catalog omits.
+
+## 4. Project Context
+
+If the project has no `/project-context` skill, recommend the user run
+`/setup-project-context`.
