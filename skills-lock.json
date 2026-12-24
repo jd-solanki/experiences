@@ -77,6 +77,13 @@
       "source": "jd-solanki/ai",
       "sourceType": "github"
     },
+    "implement": {
+      "commit": "e11757ff4d9f2a24feb5da253b3c4ca27c26cff1",
+      "computedHash": "2d0b8d4c16a185500137d8a2e5f362c6f15449fd883453bb259ddf1bb679d103",
+      "skillPath": "skills/engineering/implement/SKILL.md",
+      "source": "jd-solanki/ai",
+      "sourceType": "github"
+    },
     "improve-codebase-architecture": {
       "commit": "ab64d9d29e8af6ad0bfe4417dcbf60fab9c27b10",
       "computedHash": "00acc4a8321ac331475d0bda2528782f9f0a4aac17a23a9fcfbfafec20afbb19",
