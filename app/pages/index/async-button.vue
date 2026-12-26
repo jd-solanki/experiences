@@ -43,8 +43,8 @@ const configCons = computed(() =>
 </script>
 
 <template>
-  <PagePanel title="Async button">
-    <template #right>
+  <PageLayout title="Async button">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -90,5 +90,5 @@ const configCons = computed(() =>
         <DemoDisableToast />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>

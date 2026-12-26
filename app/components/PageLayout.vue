@@ -17,7 +17,7 @@ const open = useSidebarOpen()
         @click="open = !open"
       />
       <h1 class="flex-1 font-semibold text-highlighted truncate">{{ title }}</h1>
-      <slot name="right" />
+      <slot name="end" />
     </div>
 
     <div class="flex-1 overflow-y-auto p-4">

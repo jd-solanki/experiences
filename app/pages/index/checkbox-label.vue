@@ -37,8 +37,8 @@ const configCons = computed(() =>
 </script>
 
 <template>
-  <PagePanel title="Checkbox label">
-    <template #right>
+  <PageLayout title="Checkbox label">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -78,5 +78,5 @@ const configCons = computed(() =>
         <DemoUnlinkedLabel />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>

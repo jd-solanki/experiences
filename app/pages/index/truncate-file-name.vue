@@ -15,8 +15,8 @@ const files = {
 </script>
 
 <template>
-  <PagePanel title="Truncate file name">
-    <template #right>
+  <PageLayout title="Truncate file name">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -48,5 +48,5 @@ const files = {
         <DemoFileList />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>

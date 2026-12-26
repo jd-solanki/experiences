@@ -18,8 +18,8 @@ const files = {
 </script>
 
 <template>
-  <PagePanel title="Form validation">
-    <template #right>
+  <PageLayout title="Form validation">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -51,5 +51,5 @@ const files = {
         <DemoKeystrokeValidation />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>

@@ -13,8 +13,8 @@ const files = {
 </script>
 
 <template>
-  <PagePanel title="Icon actions">
-    <template #right>
+  <PageLayout title="Icon actions">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -50,5 +50,5 @@ const files = {
         <DemoReplyActions />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>

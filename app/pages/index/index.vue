@@ -1,6 +1,6 @@
 <template>
-  <!-- Gives `/` a navbar, so mobile gets the sidebar toggle. -->
-  <PagePanel title="Experiences">
+  <!-- Without it, `/` has no sidebar toggle on mobile. -->
+  <PageLayout title="Experiences">
     <p class="text-muted">Pick a UX comparison from the sidebar.</p>
-  </PagePanel>
+  </PageLayout>
 </template>

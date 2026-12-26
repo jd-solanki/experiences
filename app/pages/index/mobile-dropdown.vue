@@ -41,8 +41,8 @@ const configCons = computed(() =>
 </script>
 
 <template>
-  <PagePanel title="Mobile dropdown">
-    <template #right>
+  <PageLayout title="Mobile dropdown">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -83,5 +83,5 @@ const configCons = computed(() =>
         <DemoSortSelect />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>

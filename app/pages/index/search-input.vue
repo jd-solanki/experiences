@@ -15,8 +15,8 @@ const files = {
 </script>
 
 <template>
-  <PagePanel title="Search input">
-    <template #right>
+  <PageLayout title="Search input">
+    <template #end>
       <PageCode :files="files" />
     </template>
 
@@ -51,5 +51,5 @@ const files = {
         <DemoInstantFilter />
       </DemoCard>
     </div>
-  </PagePanel>
+  </PageLayout>
 </template>
