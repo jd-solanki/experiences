@@ -41,52 +41,47 @@ const configCons = computed(() =>
 </script>
 
 <template>
-  <UDashboardPanel>
-    <template #header>
-      <UDashboardNavbar title="Mobile dropdown">
-        <template #right>
-          <PageCode :files="files" />
+  <PagePanel title="Mobile dropdown">
+    <template #right>
+      <PageCode :files="files" />
+    </template>
+
+    <div class="grid sm:grid-cols-2 gap-6">
+      <DemoCard
+        best
+        title="Dropdown on desktop, drawer on mobile"
+        description="A website should feel like a native app on a phone. The same field opens its options in a drawer there."
+        :pros="[
+          'Each device gets the pattern its users know.',
+          'The field looks the same on both. Only the way the options open changes.',
+        ]"
+        :config-pros="configPros"
+        :config-cons="configCons"
+      >
+        <DemoSortSelect :drawer="drawer" />
+
+        <template #config>
+          <USwitch
+            v-model="drawer"
+            label="Open the options in a drawer"
+            description="Turns on by itself on a small screen."
+            :ui="{ root: 'flex-row-reverse justify-between', wrapper: 'ms-0 me-2' }"
+          />
         </template>
-      </UDashboardNavbar>
-    </template>
-    <template #body>
-      <div class="grid sm:grid-cols-2 gap-6">
-        <DemoCard
-          best
-          title="Dropdown on desktop, drawer on mobile"
-          description="A website should feel like a native app on a phone. The same field opens its options in a drawer there."
-          :pros="[
-            'Each device gets the pattern its users know.',
-            'The field looks the same on both. Only the way the options open changes.',
-          ]"
-          :config-pros="configPros"
-          :config-cons="configCons"
-        >
-          <DemoSortSelect :drawer="drawer" />
+      </DemoCard>
 
-          <template #config>
-            <USwitch
-              v-model="drawer"
-              label="Open the options in a drawer"
-              description="Turns on by itself on a small screen."
-              :ui="{ root: 'flex-row-reverse justify-between', wrapper: 'ms-0 me-2' }"
-            />
-          </template>
-        </DemoCard>
-
-        <DemoCard
-          title="Dropdown everywhere"
-          description="The same small dropdown opens on every device."
-          :pros="['Simple to build. One component, no extra code.', 'Works well with a mouse.']"
-          :cons="[
-            'On a phone, the rows are small. It is easy to tap the wrong one.',
-            'The options open where the field is, which can be far from the thumb.',
-            'It feels like a desktop website on a phone. The user cannot drag it to close.',
-          ]"
-        >
-          <DemoSortSelect />
-        </DemoCard>
-      </div>
-    </template>
-  </UDashboardPanel>
+      <DemoCard
+        title="Dropdown everywhere"
+        description="The same small dropdown opens on every device."
+        :pros="['Simple to build. One component, no extra code.', 'Works well with a mouse.']"
+        :cons="[
+          'On a phone, the rows are small. It is easy to tap the wrong one.',
+          'The options open where the field is, which can be far from the thumb.',
+          'It feels like a desktop website on a phone. The user cannot drag it to close.',
+        ]"
+      >
+        <DemoSortSelect />
+      </DemoCard>
+    </div>
+  </PagePanel>
 </template>

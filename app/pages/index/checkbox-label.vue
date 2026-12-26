@@ -37,51 +37,46 @@ const configCons = computed(() =>
 </script>
 
 <template>
-  <UDashboardPanel>
-    <template #header>
-      <UDashboardNavbar title="Checkbox label">
-        <template #right>
-          <PageCode :files="files" />
+  <PagePanel title="Checkbox label">
+    <template #right>
+      <PageCode :files="files" />
+    </template>
+
+    <div class="grid sm:grid-cols-2 gap-6">
+      <DemoCard
+        best
+        title="Clickable label"
+        description="The label is linked to the checkbox. Click the text to tick the box."
+        :pros="[
+          'Users expect this. Clicking the text works the first time.',
+          'Screen readers read the label with the checkbox, so the box has a name.',
+        ]"
+        :config-pros="configPros"
+        :config-cons="configCons"
+      >
+        <DemoLinkedLabel :card="card" />
+
+        <template #config>
+          <USwitch
+            v-model="card"
+            label="Card variant: padded rows with a border"
+            :ui="{ root: 'flex-row-reverse justify-between', wrapper: 'ms-0 me-2' }"
+          />
         </template>
-      </UDashboardNavbar>
-    </template>
-    <template #body>
-      <div class="grid sm:grid-cols-2 gap-6">
-        <DemoCard
-          best
-          title="Clickable label"
-          description="The label is linked to the checkbox. Click the text to tick the box."
-          :pros="[
-            'Users expect this. Clicking the text works the first time.',
-            'Screen readers read the label with the checkbox, so the box has a name.',
-          ]"
-          :config-pros="configPros"
-          :config-cons="configCons"
-        >
-          <DemoLinkedLabel :card="card" />
+      </DemoCard>
 
-          <template #config>
-            <USwitch
-              v-model="card"
-              label="Card variant: padded rows with a border"
-              :ui="{ root: 'flex-row-reverse justify-between', wrapper: 'ms-0 me-2' }"
-            />
-          </template>
-        </DemoCard>
-
-        <DemoCard
-          title="Plain text label"
-          description="The text sits next to the checkbox but is not linked. Only the small box is clickable."
-          :pros="['Looks the same as the linked label.']"
-          :cons="[
-            'Clicking the text does nothing. Users think the form is broken.',
-            'The click area is only the small box. It is hard to hit, mostly on touch screens.',
-            'Screen readers say only checkbox, with no name. This fails accessibility rules.',
-          ]"
-        >
-          <DemoUnlinkedLabel />
-        </DemoCard>
-      </div>
-    </template>
-  </UDashboardPanel>
+      <DemoCard
+        title="Plain text label"
+        description="The text sits next to the checkbox but is not linked. Only the small box is clickable."
+        :pros="['Looks the same as the linked label.']"
+        :cons="[
+          'Clicking the text does nothing. Users think the form is broken.',
+          'The click area is only the small box. It is hard to hit, mostly on touch screens.',
+          'Screen readers say only checkbox, with no name. This fails accessibility rules.',
+        ]"
+      >
+        <DemoUnlinkedLabel />
+      </DemoCard>
+    </div>
+  </PagePanel>
 </template>

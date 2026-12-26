@@ -43,57 +43,52 @@ const configCons = computed(() =>
 </script>
 
 <template>
-  <UDashboardPanel>
-    <template #header>
-      <UDashboardNavbar title="Async button">
-        <template #right>
-          <PageCode :files="files" />
+  <PagePanel title="Async button">
+    <template #right>
+      <PageCode :files="files" />
+    </template>
+
+    <div class="grid sm:grid-cols-2 gap-6">
+      <DemoCard
+        best
+        title="Inline feedback"
+        :description="
+          checkMark
+            ? 'Spinner in button, then check mark, then reset.'
+            : 'Spinner in button, then a tooltip that says Saved.'
+        "
+        :pros="[
+          'Feedback shows where the user clicked. The eyes do not need to move.',
+          'The spinner shows that the save is in progress.',
+          'The button is blocked while it saves, so a double click does not save twice.',
+        ]"
+        :config-pros="configPros"
+        :config-cons="configCons"
+      >
+        <DemoInlineFeedback :check-mark="checkMark" />
+
+        <template #config>
+          <USwitch
+            v-model="checkMark"
+            label="Show a check mark instead of the tooltip"
+            :ui="{ root: 'flex-row-reverse justify-between', wrapper: 'ms-0 me-2' }"
+          />
         </template>
-      </UDashboardNavbar>
-    </template>
-    <template #body>
-      <div class="grid sm:grid-cols-2 gap-6">
-        <DemoCard
-          best
-          title="Inline feedback"
-          :description="
-            checkMark
-              ? 'Spinner in button, then check mark, then reset.'
-              : 'Spinner in button, then a tooltip that says Saved.'
-          "
-          :pros="[
-            'Feedback shows where the user clicked. The eyes do not need to move.',
-            'The spinner shows that the save is in progress.',
-            'The button is blocked while it saves, so a double click does not save twice.',
-          ]"
-          :config-pros="configPros"
-          :config-cons="configCons"
-        >
-          <DemoInlineFeedback :check-mark="checkMark" />
+      </DemoCard>
 
-          <template #config>
-            <USwitch
-              v-model="checkMark"
-              label="Show a check mark instead of the tooltip"
-              :ui="{ root: 'flex-row-reverse justify-between', wrapper: 'ms-0 me-2' }"
-            />
-          </template>
-        </DemoCard>
-
-        <DemoCard
-          title="Disable + toast"
-          description="Button disabled while working, then toast."
-          :pros="['The button is blocked while it saves, so a double click does not save twice.']"
-          :cons="[
-            'A disabled button shows no progress. It can look broken.',
-            'The result shows far away in a toast. The eyes must move from the button.',
-            'Toasts pile up and add noise when users save often.',
-            'The toast covers part of the page for some seconds.',
-          ]"
-        >
-          <DemoDisableToast />
-        </DemoCard>
-      </div>
-    </template>
-  </UDashboardPanel>
+      <DemoCard
+        title="Disable + toast"
+        description="Button disabled while working, then toast."
+        :pros="['The button is blocked while it saves, so a double click does not save twice.']"
+        :cons="[
+          'A disabled button shows no progress. It can look broken.',
+          'The result shows far away in a toast. The eyes must move from the button.',
+          'Toasts pile up and add noise when users save often.',
+          'The toast covers part of the page for some seconds.',
+        ]"
+      >
+        <DemoDisableToast />
+      </DemoCard>
+    </div>
+  </PagePanel>
 </template>
